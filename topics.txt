@@ -1,0 +1,574 @@
+1. Core Python (Deep Understanding)
+Python Internals
+
+    Python memory model
+
+    Mutable vs immutable objects
+
+    Reference counting
+
+    Garbage collection
+
+    Python object model
+
+    __slots__
+
+    Python bytecode
+
+    GIL (Global Interpreter Lock)
+
+Data Structures
+
+    Lists internals
+
+    Tuples
+
+    Dictionaries (hash table mechanics)
+
+    Sets
+
+    collections module
+
+    defaultdict
+
+    Counter
+
+    deque
+
+    OrderedDict
+
+    Heap (heapq)
+
+    Priority queues
+
+Functional Programming
+
+    lambda
+
+    map
+
+    filter
+
+    reduce
+
+    list comprehensions
+
+    generator expressions
+
+    Iteration Protocol
+
+    iterators
+
+    generators
+
+    yield
+
+    generator pipelines
+
+    Decorators
+
+    writing decorators
+
+    decorator with arguments
+
+    class decorators
+
+Context Managers
+
+    with statement
+
+    custom context manager
+
+    contextlib
+
+Object Oriented Programming
+
+    inheritance
+
+    multiple inheritance
+
+    MRO
+
+    abstract base classes
+
+    dataclasses
+
+Python Standard Libraries
+
+    itertools
+
+    functools
+
+    bisect
+
+    collections
+
+    math
+
+    statistics
+
+2. Performance & Optimization in Python
+Time Complexity
+
+    Big O
+
+    Amortized complexity
+
+    Memory Optimization
+
+    generators vs lists
+
+    memory profiling
+
+    sys.getsizeof
+
+Profiling Tools
+
+    cProfile
+
+    line_profiler
+
+    memory_profiler
+
+Optimization Techniques
+
+    avoiding loops
+
+    vectorization
+
+    caching (lru_cache)
+
+    pre-allocation
+
+Parallelism
+
+    multiprocessing
+
+    threading
+
+    async programming
+
+    concurrent futures
+
+Just-In-Time Compilation
+
+    using Numba
+
+    compiling numerical loops
+
+C Extensions
+
+    Cython basics
+
+    integrating C libraries
+
+3. NumPy Mastery
+
+You must deeply understand NumPy.
+
+Core Concepts
+
+    ndarray structure
+
+    dtype
+
+    strides
+
+    memory layout
+
+    Indexing
+
+    slicing
+
+    fancy indexing
+
+    boolean indexing
+
+Broadcasting
+
+    broadcasting rules
+
+    performance advantages
+
+Vectorization
+
+    replacing loops
+
+    universal functions (ufuncs)
+
+Mathematical Operations
+
+    linear algebra
+
+    dot products
+
+    matrix multiplication
+
+    eigenvalues
+
+Random Sampling
+
+    random number generators
+
+    distributions
+
+Numerical Methods
+
+    solving linear systems
+
+    numerical integration
+
+    interpolation
+
+Performance
+
+    memory alignment
+
+    avoiding copies
+
+    views vs copies
+
+4. Scientific Computing
+
+Using libraries like SciPy.
+
+Optimization
+
+    gradient descent
+
+    numerical optimization
+
+    constrained optimization
+
+Statistics
+
+    probability distributions
+
+    hypothesis testing
+
+    confidence intervals
+
+    Signal Processing
+
+    filtering
+
+    FFT
+
+    Interpolation
+
+    spline interpolation
+
+    curve fitting
+
+5. Algorithms (Very Important)
+Searching
+
+    binary search
+
+    interpolation search
+
+Sorting
+
+    quicksort
+
+    mergesort
+
+    heapsort
+
+    timsort
+
+Hashing
+
+    hash tables
+
+    collision resolution
+
+Graph Algorithms
+
+    BFS
+
+    DFS
+
+    shortest path
+
+    Dijkstra
+
+    topological sort
+
+Dynamic Programming
+
+    memoization
+
+    tabulation
+
+Greedy Algorithms
+
+    interval scheduling
+
+    knapsack
+
+Sliding Window
+
+    max/min window
+
+    streaming data
+
+Two Pointers
+
+    pair sums
+
+    interval merging
+
+    Heap Problems
+
+    running median
+
+    top-k elements
+
+6. Data Handling
+Large Data
+
+    memory-efficient processing
+
+    File Formats
+
+    CSV
+
+    Parquet
+
+    HDF5
+
+    Data Pipelines
+
+    streaming ingestion
+
+7. Pandas (Still Important)
+
+Using pandas.
+
+Topics:
+
+    indexing
+
+    groupby
+
+    merge/join
+
+    rolling windows
+
+    time series indexing
+
+    resampling
+
+8. Testing & Code Quality
+Unit Testing
+
+    pytest
+
+    Code Quality
+
+    linting
+
+    type hints
+
+Documentation
+
+    docstrings
+
+9. System Design (Quant Systems)
+Trading Architecture
+
+    market data pipelines
+
+    execution systems
+
+    Low Latency Design
+
+    event-driven architecture
+
+    asynchronous systems
+
+10. Practical Quant Coding
+
+    Examples:
+
+    compute rolling volatility
+
+    backtesting engine
+
+    order book simulation
+
+    Monte Carlo option pricing
+
+    signal generation
+
+11. Math for Quant Dev
+Probability
+
+    distributions
+
+    expectation
+
+    variance
+
+    Linear Algebra
+
+    eigenvalues
+
+    matrix decomposition
+
+    Calculus
+
+    gradients
+
+    optimization
+
+12. Interview Coding Problems
+
+Expect questions like:
+
+    top K frequent elements
+
+    running median
+
+    rolling statistics
+
+    vectorize this loop
+
+    optimize slow code
+
+    simulate random process
+13. Data Structures for Quant Systems
+Order Books
+
+priority queues
+
+balanced trees
+
+Time Series Storage
+
+ring buffers
+
+rolling windows
+
+Streaming Algorithms
+
+reservoir sampling
+
+online statistics
+
+14. Time Series Analysis
+
+Very important for quant roles.
+
+Basics
+
+    stationarity
+
+    autocorrelation
+
+    partial autocorrelation
+
+    Models
+
+    AR
+
+    MA
+
+    ARMA
+
+    ARIMA
+
+Volatility Models
+
+    ARCH
+
+    GARCH
+
+Rolling Statistics
+
+    moving average
+
+    EWMA
+
+Event Analysis
+
+    event studies
+
+    market impact
+
+15. Quantitative Finance Concepts
+Financial Instruments
+
+    equities
+
+    bonds
+
+    futures
+
+    options
+
+    swaps
+
+    Derivatives Pricing
+
+    Black-Scholes
+
+    binomial trees
+
+    Monte Carlo pricing
+
+    Risk Metrics
+
+    VaR
+
+    CVaR
+
+    drawdown
+
+    Portfolio Theory
+
+    mean-variance optimization
+
+    efficient frontier
+
+16. Market Microstructure
+
+Important for trading systems.
+
+    Order Types
+
+    market orders
+
+    limit orders
+
+    Order Book
+
+    bid/ask
+
+    spreads
+
+    Liquidity
+
+    slippage
+
+    price impact
+
+    Execution Algorithms
+
+    TWAP
+
+    VWAP
+
+17. Numerical Simulation
+    Monte Carlo
+
+    random walks
+
+    Brownian motion
+
+    Stochastic Processes
+
+    geometric Brownian motion
+
+    Ornstein-Uhlenbeck
